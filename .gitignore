@@ -1,0 +1,18 @@
+# Credentials and local state — never commit these.
+credentials.json
+key.json
+*.key
+*.pem
+*token*
+*secret*
+*state*.json
+registration-response.json
+challenge.json
+.session-cookies.txt
+.env
+.env.*
+
+# Python noise
+__pycache__/
+*.pyc
+*.pyo
